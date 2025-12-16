@@ -39,7 +39,7 @@ class XorCipher {
 }
 
 // Main Password Vault AppliPasswordVaultAppcation
-public class  PasswordVaultApp{
+public class  passwordVaultApp{
     private static HashMap<String, PasswordEntry> vault = new HashMap<>();
     private static XorCipher cipher = new XorCipher();
     private static final String EXPORT_FILE = "vault.dat";
